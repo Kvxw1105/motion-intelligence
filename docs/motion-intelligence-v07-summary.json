@@ -1,0 +1,53 @@
+{
+  "base": "03d094f41b79e93fc583f5f6ecad6beb79a64c16",
+  "tests_passed": 38,
+  "inherited_tests": 30,
+  "new_tests": 8,
+  "wave": {
+    "status": "candidate",
+    "mechanism": "traveling_wave",
+    "parameters": {
+      "center_y": 193.3988393912439,
+      "amplitude_px": 134.33415870486758,
+      "radians_per_domain": 6.283880273576882,
+      "radians_per_second": 0.49997994894343456,
+      "phase_rad": -3.1331270203765227,
+      "x_domain": [
+        82.0,
+        443.0
+      ]
+    },
+    "metrics": {
+      "heldout_curve_rmse_px": 0.6408797867809818,
+      "heldout_frozen_phase_rmse_px": 53.579185108225175,
+      "train_points": 3025,
+      "holdout_points": 3025,
+      "holdout_frames": 25
+    },
+    "frame_count": 50
+  },
+  "rain": {
+    "status": "unknown",
+    "reason": "not_a_single_supported_chromatic_curve"
+  },
+  "comparison": {
+    "frames": 50,
+    "foreground_iou": 0.4727351243912775,
+    "symmetric_distance_px": 0.3165756899118424,
+    "worst_frame": 36
+  },
+  "video_sha256": {
+    "simple_anim": "f5794f31098e4b257da07555aaae7da54fcfe2db8d9c0cc0a30acbf175cdfbdf",
+    "rain": "fddfdecc9ba5ceab810dcdef3eced81b40318637b201b819039b9e8f9ae84205",
+    "rebuilt": "d2aa74770fb55c5af16bf5f5b7ea243a7bdc461ab7a4ae5295c5b28d6cced614",
+    "remix": "863e0f754be89ccff4dec9bbe28c6d9e6451c17729f348c8a572805edcc461c3"
+  },
+  "reference_reproduction_byte_identical": true,
+  "renderer_reproduction_byte_identical": true,
+  "scope": "external authored examples locally encoded; same project, not blind, not an unseen-video benchmark",
+  "upstream_report_run": false,
+  "external_model_run": false,
+  "fidelity_pass": false,
+  "first_failure": "missing foreground after 1px pale line encode",
+  "rerun_timeout": "prior full rerun stopped after 31 tests; final 38 passed with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1"
+}

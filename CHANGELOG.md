@@ -42,3 +42,11 @@
 - Add four original linked UI motion recipes, editable theme and data path, deterministic frame renderer and synthetic cues.
 - Add decoded hold proof, layout checks, plan/video hashes and stale-proof guard; generate A/B/C evaluation protocol without provider calls.
 - Retain 23 previous tests, add 7, record real 30-test run and controlled reference/rebuild/remix metrics and limitations.
+
+
+## V0.7 development (2026-12-08)
+
+- Add bounded pixel-driven traveling-wave discovery and explicit unknown rejection, disjoint temporal/column holdouts and frozen-phase baseline.
+- Add source-independent wave rendering, theme transfer, foreground-only comparison, verified local external-reference gallery wrapper.
+- Add exact-source report binding and text/image/video model packets; reports remain unverified context, no dispatch.
+- Retain 30 tests, add eight; record actual 38-test run, external sample results, failed first render and rerun timeout, and fidelity limitations.

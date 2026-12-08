@@ -63,3 +63,8 @@ Independently authored rea_upgrade/spatial_layers.py and render_layers.py reuse 
 ## V0.6 additive extension
 
 Independently authored director, render_director, director_proof, demo_director and trial_protocol modules reuse existing evidence/metrics, installed OpenCV, NumPy, Pillow and FFmpeg runtime. Local Lato font required or locally licensed substitute; no fonts, binaries, media from third parties, private research pages, copied external templates, or model weights distributed. Public OpenMotion, OneTake, HyperFrames and Remotion docs provide method references only. See docs/motion-intelligence-director-v06.md. Existing upstream LICENSE and NOTICE unchanged.
+
+
+## V0.7 additive extension
+
+Original open_world, render_wave and reference_gallery modules reuse installed OpenCV, NumPy, SciPy, FFmpeg and existing MIE evidence/director code. Reference source: matplotlib/matplotlib commit 8aff9c314b5d3d1ff2cd3c47b0ab49bd7b1fc217, gallery simple_anim.py and rain.py (Nicolas P. Rougier), Matplotlib license and copyright retained in local research package; source blobs and render modifications recorded in docs/motion-intelligence-open-world-v07.md. No external source files, reference videos, fonts, model weights, dependency binaries or private research material added to this GitHub commit. Existing upstream LICENSE and NOTICE unchanged.
