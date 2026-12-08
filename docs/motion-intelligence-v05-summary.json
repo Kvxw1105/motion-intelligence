@@ -1,0 +1,145 @@
+[
+  {
+    "seed": 23,
+    "frames": 72,
+    "means": {
+      "ssim": 0.9605941838688321,
+      "edge_f1": 0.9991940354232113,
+      "lab_mae": 0.008299613086920645,
+      "pixel_mae": 0.0125322583804114
+    },
+    "camera_translation_rmse_px": 0.3083198185546468,
+    "camera_translation_max_abs_px": 0.7853135792114294,
+    "scale_mae": 0.0002541395511447368,
+    "rotation_mae_deg": 0.04969425507441216,
+    "background_marks": 110,
+    "camera_keys": 2,
+    "objects": [
+      {
+        "id": "layer-1",
+        "role_for_evaluation": "front",
+        "observed_frames": 72,
+        "inferred_frames": [],
+        "observed_center_mae_px": 0.5141026760958118,
+        "inferred_center_mae_px": null,
+        "keys": 6
+      },
+      {
+        "id": "layer-2",
+        "role_for_evaluation": "back",
+        "observed_frames": 51,
+        "inferred_frames": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "observed_center_mae_px": 0.43618316688101194,
+        "inferred_center_mae_px": 0.6929823500686988,
+        "keys": 10
+      }
+    ],
+    "relations": [
+      {
+        "front": "layer-1",
+        "back": "layer-2",
+        "support_frames": 25,
+        "first_frame": 28,
+        "last_frame": 52
+      }
+    ],
+    "layer_order": [
+      "layer-2",
+      "layer-1"
+    ]
+  },
+  {
+    "seed": 91,
+    "frames": 72,
+    "means": {
+      "ssim": 0.9641667298144765,
+      "edge_f1": 0.9991258766712308,
+      "lab_mae": 0.008287135970830504,
+      "pixel_mae": 0.012059889022364385
+    },
+    "camera_translation_rmse_px": 0.42491467777686814,
+    "camera_translation_max_abs_px": 0.9468955056905681,
+    "scale_mae": 0.0011182776652873137,
+    "rotation_mae_deg": 0.05981533878897199,
+    "background_marks": 110,
+    "camera_keys": 2,
+    "objects": [
+      {
+        "id": "layer-1",
+        "role_for_evaluation": "front",
+        "observed_frames": 72,
+        "inferred_frames": [],
+        "observed_center_mae_px": 0.49345153193567526,
+        "inferred_center_mae_px": null,
+        "keys": 10
+      },
+      {
+        "id": "layer-2",
+        "role_for_evaluation": "back",
+        "observed_frames": 50,
+        "inferred_frames": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "observed_center_mae_px": 0.48111945718416793,
+        "inferred_center_mae_px": 0.9830629574635196,
+        "keys": 8
+      }
+    ],
+    "relations": [
+      {
+        "front": "layer-1",
+        "back": "layer-2",
+        "support_frames": 26,
+        "first_frame": 24,
+        "last_frame": 49
+      }
+    ],
+    "layer_order": [
+      "layer-2",
+      "layer-1"
+    ]
+  }
+]

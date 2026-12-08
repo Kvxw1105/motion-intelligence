@@ -27,3 +27,10 @@
 - Record frame-linked handoff candidates, horizontal order changes and observation gaps; link existing V0.2 evidence by hash.
 - Compile per-visible-run editable geometric keyframes with withheld interpolation samples and deterministic source-independent renderer.
 - Add five regression tests and document 18 passing tests, 96-frame comparison, and limitations.
+
+
+## V0.5 development (2026-12-08)
+
+- Add OpenCV forward/backward LK and RANSAC similarity registration, adjacent transforms, residual layer trajectories, occlusion ownership candidates and unknown-gap rejection.
+- Reconstruct neutral circular texture and hue disks as editable vector layers, with evidence linkage and deterministic rendering independent of source footage.
+- Add five tests, retain 18 prior tests, record two 72-frame synthetic comparisons and limits.

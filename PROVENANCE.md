@@ -53,3 +53,8 @@ New independently authored rea_upgrade/inverse.py and render_vector.py reuse exi
 ## V0.4 additive extension
 
 Independently authored rea_upgrade/scene_graph.py and render_scene.py reuse installed OpenCV, NumPy and SciPy linear_sum_assignment, not third-party copied code. No new dependency or model weights. OpenMotion and OneTake informed general editable-project and continuity concepts only. See docs/motion-intelligence-scene-v04.md. No private research, external video, or restricted templates added. Existing upstream LICENSE and NOTICE unchanged.
+
+
+## V0.5 additive extension
+
+Independently authored rea_upgrade/spatial_layers.py and render_layers.py reuse installed OpenCV, NumPy, existing V0.4 simplifier and V0.2 evidence modules. No new dependency, copied external code, model weights, external media or private research assets. Public OpenMotion / OneTake concepts only. See docs/motion-intelligence-spatial-v05.md for exact references, methods, profile-specific calibration and limitations. Existing upstream LICENSE and NOTICE unchanged.
