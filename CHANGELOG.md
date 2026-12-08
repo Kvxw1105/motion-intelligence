@@ -34,3 +34,11 @@
 - Add OpenCV forward/backward LK and RANSAC similarity registration, adjacent transforms, residual layer trajectories, occlusion ownership candidates and unknown-gap rejection.
 - Reconstruct neutral circular texture and hue disks as editable vector layers, with evidence linkage and deterministic rendering independent of source footage.
 - Add five tests, retain 18 prior tests, record two 72-frame synthetic comparisons and limits.
+
+
+## V0.6 development (2026-12-08)
+
+- Add evidence-to-Director IR bridge with annotated semantic jobs, measured cue anchors, explicit uncertainty and optional upstream report adapter.
+- Add four original linked UI motion recipes, editable theme and data path, deterministic frame renderer and synthetic cues.
+- Add decoded hold proof, layout checks, plan/video hashes and stale-proof guard; generate A/B/C evaluation protocol without provider calls.
+- Retain 23 previous tests, add 7, record real 30-test run and controlled reference/rebuild/remix metrics and limitations.

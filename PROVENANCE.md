@@ -58,3 +58,8 @@ Independently authored rea_upgrade/scene_graph.py and render_scene.py reuse inst
 ## V0.5 additive extension
 
 Independently authored rea_upgrade/spatial_layers.py and render_layers.py reuse installed OpenCV, NumPy, existing V0.4 simplifier and V0.2 evidence modules. No new dependency, copied external code, model weights, external media or private research assets. Public OpenMotion / OneTake concepts only. See docs/motion-intelligence-spatial-v05.md for exact references, methods, profile-specific calibration and limitations. Existing upstream LICENSE and NOTICE unchanged.
+
+
+## V0.6 additive extension
+
+Independently authored director, render_director, director_proof, demo_director and trial_protocol modules reuse existing evidence/metrics, installed OpenCV, NumPy, Pillow and FFmpeg runtime. Local Lato font required or locally licensed substitute; no fonts, binaries, media from third parties, private research pages, copied external templates, or model weights distributed. Public OpenMotion, OneTake, HyperFrames and Remotion docs provide method references only. See docs/motion-intelligence-director-v06.md. Existing upstream LICENSE and NOTICE unchanged.

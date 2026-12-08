@@ -1,0 +1,129 @@
+{
+  "comparison": {
+    "ssim": 0.9918685023983319,
+    "edge_f1": 0.9687423514852155,
+    "lab_mae": 0.00046563971003668787,
+    "pixel_mae": 0.0011447093818560462,
+    "change_mae": 0.0010660960447749551,
+    "motion_energy_ref": 0.0006171583027631372,
+    "motion_energy_candidate": 0.0006423538956468991,
+    "flow_error_px_per_s": 29.129349693405526,
+    "active_motion_fraction": 0.016593526299408655
+  },
+  "samples": 120,
+  "coverage": true,
+  "anchor_truth_s": [
+    2.08,
+    4.71,
+    7.38
+  ],
+  "anchors_s": [
+    2.086,
+    4.716,
+    7.386
+  ],
+  "anchor_kinds": [
+    "audio_onset_candidate",
+    "audio_onset_candidate",
+    "audio_onset_candidate"
+  ],
+  "anchor_mae_s": 0.006000000000000079,
+  "reference_mode": "same original primitive vocabulary, independent timing; manual semantic hints; not a blind reconstruction",
+  "model_calls": 0,
+  "rebuilt_proof_pass": true,
+  "remix_proof_pass": true,
+  "proofs": {
+    "rebuilt": {
+      "schema": "director-proof/0.6",
+      "ir_sha256": "198d291082b3d4728010821139c3f6312226087f7d9cf09dce5ff044cf46d8c6",
+      "video_sha256": "47296e1a253b11fb4f626a4662bdb1b29e766c3c55820238cc2d344fdb8dd61e",
+      "sample_hz": 12,
+      "decoded_samples": 120,
+      "holds": [
+        {
+          "beat": "b1",
+          "count": 4,
+          "max_pixel_delta": 0.0,
+          "passed": true
+        },
+        {
+          "beat": "b2",
+          "count": 4,
+          "max_pixel_delta": 2.017267775045184e-07,
+          "passed": true
+        },
+        {
+          "beat": "b3",
+          "count": 5,
+          "max_pixel_delta": 1.3112241958879167e-07,
+          "passed": true
+        },
+        {
+          "beat": "b4",
+          "count": 9,
+          "max_pixel_delta": 9.521504580334295e-06,
+          "passed": true
+        }
+      ],
+      "checks": {
+        "duration": true,
+        "geometry": true,
+        "coverage": true,
+        "holds": true
+      },
+      "passed": true,
+      "limitations": [
+        "Hold stability is a pixel proxy, not reading comprehension or aesthetic quality.",
+        "Audio perceptual quality and actual mobile viewing are unverified."
+      ]
+    },
+    "remix": {
+      "schema": "director-proof/0.6",
+      "ir_sha256": "9ac96a7813917cb76769e4dd85c8ab2fbd7dc3995628b0fd95dafd6a011b030e",
+      "video_sha256": "6ee19949d09d2a07e8e2f90786b4390e9cd5899675162f4f350f3051a6bfe554",
+      "sample_hz": 12,
+      "decoded_samples": 120,
+      "holds": [
+        {
+          "beat": "b1",
+          "count": 4,
+          "max_pixel_delta": 7.060437212658144e-08,
+          "passed": true
+        },
+        {
+          "beat": "b2",
+          "count": 4,
+          "max_pixel_delta": 9.279432333642035e-07,
+          "passed": true
+        },
+        {
+          "beat": "b3",
+          "count": 5,
+          "max_pixel_delta": 1.9870090000040364e-06,
+          "passed": true
+        },
+        {
+          "beat": "b4",
+          "count": 9,
+          "max_pixel_delta": 1.3535866855818313e-05,
+          "passed": true
+        }
+      ],
+      "checks": {
+        "duration": true,
+        "geometry": true,
+        "coverage": true,
+        "holds": true
+      },
+      "passed": true,
+      "limitations": [
+        "Hold stability is a pixel proxy, not reading comprehension or aesthetic quality.",
+        "Audio perceptual quality and actual mobile viewing are unverified."
+      ]
+    }
+  },
+  "test_count": 30,
+  "new_tests": 7,
+  "output_fps": 24,
+  "video_frames_each": 240
+}
