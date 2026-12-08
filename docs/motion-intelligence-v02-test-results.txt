@@ -1,0 +1,17 @@
+test_av_end_to_end (test_evidence.EvidenceTest.test_av_end_to_end) ... ok
+test_no_audio_and_partial (test_evidence.EvidenceTest.test_no_audio_and_partial) ... ok
+test_selection_budget_and_coverage (test_evidence.EvidenceTest.test_selection_budget_and_coverage) ... ok
+test_shifted_audio (test_evidence.EvidenceTest.test_shifted_audio) ... ok
+test_bad_input (test_upgrade.Tests.test_bad_input) ... ok
+test_calibration_adapter_with_synthetic_renderer (test_upgrade.Tests.test_calibration_adapter_with_synthetic_renderer) ... ok
+test_holdout_acceptance (test_upgrade.Tests.test_holdout_acceptance) ... ok
+test_holdout_rejection (test_upgrade.Tests.test_holdout_rejection) ... ok
+test_real_video_comparison (test_upgrade.Tests.test_real_video_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.570s
+
+OK
+AV EVIDENCE {"selected": [0.0, 0.55, 1.15, 1.3, 1.7, 2.25, 2.65, 3.95], "uniform": [0.0, 0.55, 1.15, 1.7, 2.25, 2.8, 3.4, 3.95], "audio": [1.146, 2.596], "events": [{"t": 1.15, "frame_id": "f00023", "kind": "visual_change_candidate", "change": 0.6653, "nearest_audio_delta_s": -0.004}, {"t": 1.3, "frame_id": "f00026", "kind": "visual_change_candidate", "change": 0.6653, "nearest_audio_delta_s": -0.154}]}
+CALIBRATION {"accepted": true, "train_before": 0.01717587187886238, "train_after_trial": 0.001554302095125119, "holdout_before": 0.01701194023092588, "holdout_after_trial": 0.0014266696758568288, "changes": [{"round": 0, "scene": 0, "control": "gain", "value": 1.25, "train_loss": 0.005923651407162348}, {"round": 1, "scene": 0, "control": "gain", "value": 1.40625, "train_loss": 0.001554302095125119}], "train_samples": 3, "holdout_samples": 3, "notes": [], "limitations": ["CFR indexed frame sampling; normalize VFR reference before calibration.", "Only existing particle count, gain and glow strength are adjusted; no motion or geometry recovery."]}
+METRICS {"identical": {"ssim": 1.0, "flow_error": 0.0, "coverage_gate": true}, "delayed": {"ssim": 0.9215060432751974, "flow_error": 16.977086339678085, "coverage_gate": true}, "static": {"ssim": 0.8884908119837444, "flow_error": 28.263825280325754, "coverage_gate": true}, "truncated": {"ssim": 1.0, "flow_error": 0.0, "coverage_gate": false}}
