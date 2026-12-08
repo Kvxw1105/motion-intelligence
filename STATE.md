@@ -38,3 +38,8 @@
 ## V0.3 development branch checkpoint (2026-12-08)
 
 Supersedes the initialization-only status for this branch: V0.1 and V0.2 modules are present and their nine regression tests pass; V0.3 adds restricted chromatic rectangular object inversion and editable vector reconstruction. All 13 tests passed in the development runtime. See docs/motion-intelligence-inverse-v03.md and docs/motion-intelligence-v03-test-results.txt. No general tracking or model quality gain claimed. Browser rendering blocked; Python vector MP4 validated. Next: robust multi-object association, occlusion uncertainty and piecewise motion/scene graph. This branch has not been merged into main.
+
+
+## V0.4 development branch checkpoint (2026-12-08)
+
+Current development branch: mie/v0.4-scene, based on 6925a32104e304ebd50489e49d0d942fe82964d4. All 18 tests passed (13 inherited + 5 new). New modules perform bounded planar multi-object association, observation gap and handoff hypotheses, segmented editable keyframes, and source-independent vector rendering. Synthetic 96-frame comparison SSIM 0.989495 / edge F1 0.974815; 187 observations compressed to 27 geometry keyframes across four visible runs. See docs/motion-intelligence-scene-v04.md, docs/motion-intelligence-v04-summary.json and test log. No general occlusion reconstruction, causal proof, model A/B gain or continuous playback validation claimed. Next: camera/background separation, explicit uncertain layer relations and occlusion-aware reconstruction, hard negatives. Main unchanged.

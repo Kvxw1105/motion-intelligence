@@ -19,3 +19,11 @@
 - Add bounded object trajectory measurement, candidate curve fitting with disjoint selection/test, ambiguity indicators and editable absolute-time vector rendering.
 - Link V0.2 evidence IR by hash; add four new tests and record all 13 passing tests plus full 72-frame spatial comparison.
 - Add explicit SciPy optional dependency; no external model calls or third-party assets added.
+
+
+## V0.4 development (2026-12-08)
+
+- Add contour geometry and global assignment for multiple distinct planar objects, reject ambiguous merges and shape changes.
+- Record frame-linked handoff candidates, horizontal order changes and observation gaps; link existing V0.2 evidence by hash.
+- Compile per-visible-run editable geometric keyframes with withheld interpolation samples and deterministic source-independent renderer.
+- Add five regression tests and document 18 passing tests, 96-frame comparison, and limitations.
