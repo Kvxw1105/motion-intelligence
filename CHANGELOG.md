@@ -1,5 +1,10 @@
 # CHANGELOG.md
 
+## 2026-12-08 — 安装与运行基线验证
+
+- 本机 venv 完成基础依赖与 `[ocr,asr,dev]` extras 安装（opencv 按上游口径回滚为 headless 版），`rea-video --help` 冒烟通过。
+- 案例基线：`dual_role.mp4`（19.04 秒）完整拆解跑通，耗时 410.5 秒、退出码 0，10 镜头全部分类，总判定与置信度、ASR/OCR 结果及三处模型下载超时的降级记录已写入 `STATE.md`「验证基线」。
+
 ## 2026-12-08 — 仓库初始化，继承基线建立
 
 - 以 JuneYaooo/rea-video @ `c02a5b71758c57a59cab84f9803d0121a201591e` 为基线，全量继承其受版本控制的 952 个文件（约 80.8 MB），建立独立 Git 历史的公开仓库 motion-intelligence（非 Fork）。

@@ -14,11 +14,13 @@
 - 许可证：Apache-2.0（根 LICENSE 与 NOTICE 原样保留）；权利检查与风险项见 `PROVENANCE.md`
 - 安全扫描：2026-12-08 全仓扫描零命中，无剔除（口径见 `PROVENANCE.md`）
 
-## 验证基线
+## 验证基线（2026-12-08 实测，本机 Python 3.12.3 + ffmpeg）
 
-- 依赖安装：待本轮验证后补录
-- `rea-video --help` 冒烟：待本轮验证后补录
-- 真实案例运行：待本轮验证后补录
+- 依赖安装：`pip install -e .` 成功（约 46 秒，rea-video 0.1.0，含 videomd 1.2.0、onnxruntime、opencv-python-headless 等）；可选 extras `[ocr,asr,dev]` 亦安装成功（约 27 秒，sherpa-onnx、rapidocr-onnxruntime、pytest）。注意 rapidocr 会拉入 opencv-python（GUI 版），已按上游口径卸载并强制重装 headless 版（cv2 4.14.0 验证通过）。
+- `rea-video --help` 冒烟：通过，退出码 0，27 个子命令完整列出。
+- 真实案例运行：`rea-video decompose --no-vlm` 跑 `docs/cases/videos/dual_role.mp4`（480×854、19.04 秒），退出码 0，总耗时 410.5 秒。检出 10 个镜头并全部给出确定性分类；总判定为混合制作（代码/模板渲染 59% + AI 生成视频 41%），整体置信度 0.567；产物含 breakdown.json、report.html / report.md、VIDEO.md 拆片包、storyboard.jpg（样例输出约 13 MB）。ASR 成功：SenseVoice 模型（约 239 MB）经代理下载完成并转写；OCR/剪辑包装层完成（字幕时间轴 13 句、贴纸 3 处）。
+- 已知基线问题（均为模型下载经本机代理时读超时，管线已自动降级、不影响主流程退出码）：① 人声/配乐分离失败（UVR MDX-Net 约 67 MB 下载超时）；② 人脸检测 YuNet 模型下载超时，降级 Haar 或跳过；③ 说话人分离失败（说话人模型约 35 MB 下载超时）。后续在本机复跑前先预热 `~/.cache/rea-video/models` 可消除。
+- 未开 VLM：本轮无 VLM 凭据，实拍/AI 区分只靠确定性取证，置信度有限；配好 VLM 后加 `--vlm` 重跑同一案例可得对照基线。
 - 原版测试：上游公开仓库不带测试集（`tests/`、`eval/*` 为作者本地资产，仅 `eval/RESULTS.md` 入仓），无从运行——这是上游事实，非本仓库缺失。
 
 ## 下一步
