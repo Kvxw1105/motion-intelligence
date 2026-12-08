@@ -43,3 +43,8 @@
 
 - 上游自带 `AGENTS.md` 已被本项目的协作规范取代，原件保存在 `docs/upstream-agents-original.md`。
 - `rea-video-upgrade` V0.1 增强工程不属于本次继承范围，见 `ROADMAP.md` 的待集成条目。
+
+
+## V0.3 additive extension
+
+New independently authored rea_upgrade/inverse.py and render_vector.py reuse existing V0.2 decoding, NumPy, OpenCV and optional SciPy least_squares (BSD-3-Clause); no dependency binaries bundled. OpenMotion docs and OneTake public concepts informed interface design only, no external code or restricted assets copied. See docs/motion-intelligence-inverse-v03.md for source links, limitations and evidence. Existing upstream LICENSE and NOTICE unchanged. No private research material added.

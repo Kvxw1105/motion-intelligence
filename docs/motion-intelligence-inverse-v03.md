@@ -1,0 +1,28 @@
+# Motion inversion 0.3: bounded prototype
+
+Baseline: Kvxw1105/motion-intelligence c1c767291837da8cf852a4005afc45c74417ed05. Additive extension; existing V0.1/V0.2 files are unchanged. Python 3.10+, numpy, OpenCV, ffmpeg/ffprobe; V0.3 also needs SciPy (tested 1.17.0). Install `scipy>=1.10,<2` separately or from `requirements-inverse.txt` in the standalone archive. No model calls, no downloads of weights, no third-party reference footage.
+
+```sh
+# In the remote checkout, after installing baseline dependencies and scipy:
+python -m rea_upgrade.inverse reference.mp4 --out reconstructed --with-evidence
+python -m rea_upgrade.render_vector reconstructed rebuilt.mp4
+python -m unittest discover -s mie_tests -v
+# standalone archive: use -s tests instead
+```
+
+The inference reads only decoded video, discovers dominant chromatic regions with OpenCV HSV/contours, measures center, width, height and modulo-180-degree rotation using minAreaRect, then fits constant, linear, smoothstep, cubic Bezier and damped spring candidates using SciPy least_squares. Fit, model selection and test use disjoint interleaved observations; the complexity penalty and ambiguity margin are heuristics, not calibrated probabilities. The JSON records raw observations, missing reasons, visibility runs, candidate families, residuals, alternatives, coverage, source hash and clock. A --with-evidence run links the V0.2 bundle by its hash and a common time basis; this does not recover speech or causal sound cues. A candidate project emits editable animation.json and animation.html; the HTML embeds the parameter spec (edit its inline spec to change the preview; Python renderer reads the separate JSON). The Python renderer draws geometric primitives at absolute time, does not open the source video, and exports MP4. Review-required inputs do not emit a renderer project.
+
+## Actual experiments
+
+- 13/13 unit tests passed (9 regressions, 4 new), including a second parameter fixture, 72-frame independent render/decoded comparison, exact synthetic spring fit, same-hue ambiguity and square-orientation abstention. The video fixture uses independently authored formulae and deliberately includes a brief disappearance plus tiny green distractor.
+- Primary demo 320x200, 24fps, 72 frames, 3s. Two distinct-hue non-square rectangles. Blue visible frames [0,25), [33,72); yellow [0,72). No original video frames embedded in candidate. Exact seek-repeat check passed in Python. All 72 decoded frame pairs spatial means: SSIM 0.9795260, edge F1 0.8262903, Lab MAE 0.0076670, normalized RGB/BGR pixel MAE 0.0114720; min SSIM 0.9729946. Temporal comparison at 15Hz: mean optical flow error 17.2921 px/s and coverage gate true. These are proxies, not percent fidelity or evidence of general video reconstruction quality.
+- Blue vertical spring original decay 4.3, angular frequency 11.7 per normalized clip; inferred 4.354 and 11.768; position held-out observed RMSE 0.194 px. Blue angle held-out observed RMSE 1.040 deg. Blue horizontal motion actually uses cubic Bezier but selected spring, flagged ambiguous (0.747 px test RMSE); cannot infer unique source just from trajectory. Green tiny distractor is omitted, raster edges differ. Background dominates global SSIM; edge score and inspected worst frames reveal differences.
+- Initial rectangular-fill threshold .85 rejected legitimate compressed edges; changed to .78 and reran tests. Lower threshold increases false-acceptance risk; partial occlusions that remain rectangular are not reliably detected. Full disappearance is not proof of occlusion, no hidden geometry or depth inferred. Same-color overlap, camera motion, arbitrary shapes, textures, morphs, scene cuts and arbitrary VFR remain unsupported. Scene complexity/resolution/duration explicitly bounded; not a general tracker. Spring fits limited to underdamped zero-initial-velocity family. Browser file navigation was blocked by environment administrator policy; no bypass attempted. HTML generated but browser playback/render parity, responsive UI and audio not verified. Python backend is the tested output.
+
+## Reuse and provenance
+
+- Existing rea-video motion.py inspected (motion_events, _event, _easing, _chain) on pinned own baseline; region-level events complement this new restricted object-level parameter inference. Reuse existing V0.2 presentation-time decoding and V0.1 metrics. No duplicate upstream code or assets copied.
+- OpenMotion `docs/motion-md.md` blob 5d8495677a6c638e7c5f817dd251ca96a0f55d37: distinction between creative context, editable executable project, replacement parameters and evidence. Its draft portable spec is not a universal executable animation importer. Adopted the separation independently, not a compatible implementation or copied file.
+- OneTake README (public repository feitangyuan/onetake): persistent object identity, absolute-time evaluation, continuity and actual rendering as a verification idea. Noncommercial licence; no code, assets, cases or templates adopted. Independent implementation informed by public concepts only.
+- OpenCV API (contours, minAreaRect, fillConvexPoly), SciPy least_squares (BSD-3-Clause), NumPy: imported dependencies; no copied source or distributed binaries. Existing root Apache-2.0 LICENSE/NOTICE remain intact. New source files authored independently for this project.
+- Next: expand from color-only tracking to evidence-based multi-object identity (appearance/geometry/association) with explicit occlusion uncertainty; build a multi-object scene graph and segment-wise motion/transition contracts before generalized code export. Test on synthetic adversarial and independently sourced authorized reference videos; do not publish third-party or private assets.

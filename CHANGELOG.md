@@ -12,3 +12,10 @@
 - 新增工程文件：`AGENTS.md`（协作规范）、`PROVENANCE.md`（继承关系、许可证检查、安全扫描与风险登记）、`ROADMAP.md`（长期定位与吸收方向）、`STATE.md`（状态与接管入口）、本文件。
 - 上游自带 `AGENTS.md` 原件保存在 `docs/upstream-agents-original.md`。
 - 安全扫描：全仓敏感模式扫描零命中，无文件剔除（口径与结果见 `PROVENANCE.md`）。
+
+
+## V0.3 development (2026-12-08)
+
+- Add bounded object trajectory measurement, candidate curve fitting with disjoint selection/test, ambiguity indicators and editable absolute-time vector rendering.
+- Link V0.2 evidence IR by hash; add four new tests and record all 13 passing tests plus full 72-frame spatial comparison.
+- Add explicit SciPy optional dependency; no external model calls or third-party assets added.

@@ -33,3 +33,8 @@
 
 - rea-video-upgrade V0.1 工程位置未确认（本机检索未找到），集成无法启动，等主人给出实际路径或名称。
 - 模型许可证未核：不阻塞本地研究与运行，阻塞模型权重的再分发与商用打包。
+
+
+## V0.3 development branch checkpoint (2026-12-08)
+
+Supersedes the initialization-only status for this branch: V0.1 and V0.2 modules are present and their nine regression tests pass; V0.3 adds restricted chromatic rectangular object inversion and editable vector reconstruction. All 13 tests passed in the development runtime. See docs/motion-intelligence-inverse-v03.md and docs/motion-intelligence-v03-test-results.txt. No general tracking or model quality gain claimed. Browser rendering blocked; Python vector MP4 validated. Next: robust multi-object association, occlusion uncertainty and piecewise motion/scene graph. This branch has not been merged into main.
