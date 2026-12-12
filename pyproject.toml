@@ -35,7 +35,7 @@ dev = ["pytest>=7", "jsonschema>=4"]
 rea-video = "rea_video.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["rea_video*"]
+include = ["rea_video*", "rea_upgrade*"]
 
 [tool.setuptools.package-data]
 rea_video = ["capabilities/*.yaml", "capabilities/*.json", "capabilities/*.md", "capabilities/models/*.yaml"]
