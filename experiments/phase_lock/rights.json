@@ -1,0 +1,30 @@
+{
+  "schema": "phase-lock.rights/1",
+  "references_in_repository": false,
+  "source_pixels_or_audio_in_render": false,
+  "research_inputs": [
+    {
+      "name": "Geneva drive mechanism animation.webm",
+      "attribution": "Sebastian Hirnschall (planex2d.org)",
+      "url": "https://commons.wikimedia.org/wiki/File:Geneva_drive_mechanism_animation.webm",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Geneva_drive_mechanism_animation.webm",
+      "sha256": "0236fd48cb76020c751f7d01e20e3831acca781a182b2b938aaa8827b2147d99",
+      "source_date": "2026-11-25",
+      "source_license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Motion measurement only. No source frames, diagrams or adapted media are distributed. The mathematical pin/slot relation and measured dimensionless contact duration drive independently authored art. Do not assume the repository license covers the source."
+    },
+    {
+      "name": "Cockatoo-Muybrige.gif",
+      "attribution": "Eadweard Muybridge, 1887. GIF uploaded by Bernard de Go Mars in 2025.",
+      "url": "https://commons.wikimedia.org/wiki/File:Cockatoo-Muybrige.gif",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cockatoo-Muybrige.gif",
+      "sha256": "88e0eaea56d8902cd3740af5c2c413ec53d5e26b9b71cef5ca0e79f1f348722c",
+      "source_license": "Public domain, as marked on Wikimedia Commons",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "use": "Normalized vertical brightness envelope of 21 frames only. No source footage, tracing, outlines or extracted textures in the render."
+    }
+  ],
+  "output": "All code, materials, forms, procedural stereo music and effects authored independently for this experiment. No OneTake code, fonts, templates, restricted assets, private inputs, model weights or dependency binaries included.",
+  "runtime": "Uses local Python, NumPy, OpenCV, SciPy, Pillow, FFmpeg and an H.264/AAC encoder. Their terms are separate from the repository license; no tool binaries distributed."
+}

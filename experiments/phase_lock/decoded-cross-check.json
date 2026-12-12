@@ -1,0 +1,80 @@
+[
+  {
+    "name": "offset.mp4",
+    "sha256": "9d4c5a0e6395e7203e86e8880b047bb1265c32c03ec4f2b8fccad1d5c64e7dde",
+    "fps": 30.0,
+    "resolution": [
+      960,
+      1280
+    ],
+    "frames": 360,
+    "ruby_detected": 360,
+    "cyan_detected": 360,
+    "cycles": [
+      {
+        "driver_peak_frame": 51,
+        "wheel_step_mid_frame": 58,
+        "delay_frames": 7,
+        "approx_index_degrees": 89.971
+      },
+      {
+        "driver_peak_frame": 146,
+        "wheel_step_mid_frame": 153,
+        "delay_frames": 7,
+        "approx_index_degrees": 90.35
+      },
+      {
+        "driver_peak_frame": 224,
+        "wheel_step_mid_frame": 231,
+        "delay_frames": 7,
+        "approx_index_degrees": 90.064
+      },
+      {
+        "driver_peak_frame": 309,
+        "wheel_step_mid_frame": 316,
+        "delay_frames": 7,
+        "approx_index_degrees": 89.643
+      }
+    ],
+    "median_delay_frames": 7.0
+  },
+  {
+    "name": "Night-Pollination.mp4",
+    "sha256": "9da139f9a5e8dac84460e2085486ab86a57b84d586bd059bfcea5dcacfbb6b10",
+    "fps": 30.0,
+    "resolution": [
+      960,
+      1280
+    ],
+    "frames": 360,
+    "ruby_detected": 360,
+    "cyan_detected": 360,
+    "cycles": [
+      {
+        "driver_peak_frame": 51,
+        "wheel_step_mid_frame": 51,
+        "delay_frames": 0,
+        "approx_index_degrees": 89.978
+      },
+      {
+        "driver_peak_frame": 146,
+        "wheel_step_mid_frame": 146,
+        "delay_frames": 0,
+        "approx_index_degrees": 90.365
+      },
+      {
+        "driver_peak_frame": 224,
+        "wheel_step_mid_frame": 224,
+        "delay_frames": 0,
+        "approx_index_degrees": 90.084
+      },
+      {
+        "driver_peak_frame": 309,
+        "wheel_step_mid_frame": 309,
+        "delay_frames": 0,
+        "approx_index_degrees": 89.649
+      }
+    ],
+    "median_delay_frames": 0.0
+  }
+]

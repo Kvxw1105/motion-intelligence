@@ -50,3 +50,8 @@
 - Add source-independent wave rendering, theme transfer, foreground-only comparison, verified local external-reference gallery wrapper.
 - Add exact-source report binding and text/image/video model packets; reports remain unverified context, no dispatch.
 - Retain 30 tests, add eight; record actual 38-test run, external sample results, failed first render and rerun timeout, and fidelity limitations.
+
+## 2026-12-12 | Phase Contract experiment (draft, not a new release)
+- Add a falsifiable, budgeted observation/reconstruction comparison and an executable encoded-pixel feedback loop for a bounded global phase error.
+- Add an original editable, deterministic animation/score and refusal tests; record both injected timing failure and real production failures found by the harness.
+- Do not modify inherited implementation, default CLI, license notices, or the coverage gate branch.
