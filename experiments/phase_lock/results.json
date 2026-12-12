@@ -1,0 +1,137 @@
+{
+  "baseline": "76faaab71ee859909b0f4cccdaaebed1d2c2fddc",
+  "source_sha256": "0236fd48cb76020c751f7d01e20e3831acca781a182b2b938aaa8827b2147d99",
+  "bird_sha256": "88e0eaea56d8902cd3740af5c2c413ec53d5e26b9b71cef5ca0e79f1f348722c",
+  "v07_discover": {
+    "status": "unknown",
+    "reason": "not_a_single_supported_chromatic_curve",
+    "supported_candidate": "traveling_wave"
+  },
+  "primary": {
+    "grid": {
+      "correct_signed_quarter": 0,
+      "mean_of_mae_deg": 45.5082,
+      "worst_error_deg": 108.2293
+    },
+    "stagger": {
+      "correct_signed_quarter": 4,
+      "mean_of_mae_deg": 35.4168,
+      "worst_error_deg": 96.4937
+    },
+    "contact": {
+      "correct_signed_quarter": 18,
+      "mean_of_mae_deg": 0.3663,
+      "worst_error_deg": 3.2767
+    },
+    "geometry4": {
+      "correct_signed_quarter": 18,
+      "mean_of_mae_deg": 0.0309,
+      "worst_error_deg": 0.2276
+    }
+  },
+  "single_clip_offsets": 18,
+  "prior_assisted_fixed_mae_deg": 0.991,
+  "faults_at_observation_layer_rejected_at_2deg": {
+    "unchanged": 0,
+    "frozen": 18,
+    "reversed": 18,
+    "late_3": 18
+  },
+  "final": {
+    "recipe_sha256": "ab79e895af640ba390ff4e885af627e00528d80e3b6697d2d07894b213ac98dd",
+    "input_delay": 7,
+    "before": {
+      "sha256": "9d4c5a0e6395e7203e86e8880b047bb1265c32c03ec4f2b8fccad1d5c64e7dde",
+      "decision": "retime",
+      "detected_lag_frames": 7,
+      "fitted_max_deg": 0.2619,
+      "observed_max_deg": 68.0611,
+      "observed_mae_deg": 7.046,
+      "contact_centres": [
+        51,
+        146,
+        224,
+        309
+      ],
+      "local_lags": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "follower_turns": 1.00008,
+      "frames": 360,
+      "lower_mean_delta_at_loop": 2.1333,
+      "adjacent_delta": 0.1228
+    },
+    "patch_frames": -7,
+    "revised_delay": 0,
+    "after": {
+      "sha256": "9da139f9a5e8dac84460e2085486ab86a57b84d586bd059bfcea5dcacfbb6b10",
+      "decision": "pass",
+      "detected_lag_frames": 0,
+      "fitted_max_deg": 0.2563,
+      "observed_max_deg": 0.2563,
+      "observed_mae_deg": 0.0759,
+      "contact_centres": [
+        51,
+        146,
+        224,
+        309
+      ],
+      "local_lags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "follower_turns": 1.00012,
+      "frames": 360,
+      "lower_mean_delta_at_loop": 2.0925,
+      "adjacent_delta": 0.1252
+    },
+    "audio": {
+      "peak_dbfs": -3.29,
+      "rms_dbfs": -21.5,
+      "decoded_duration_s": 12.01067,
+      "brightest_attack_delta_ms": [
+        5.0,
+        3.33,
+        3.33,
+        5.0
+      ]
+    }
+  },
+  "failures_and_revisions": [
+    {
+      "state": "initial raw non-integer floral gear ratio",
+      "lower_crop_adjacent_and_wrap": {
+        "lower_crop_358_to_359": 2.666730182926829,
+        "lower_crop_359_to_0": 12.230851117886179,
+        "lower_crop_0_to_1": 2.6765608062330624
+      },
+      "fix": "integer winding plus periodic offsets; hand-authored"
+    },
+    {
+      "state": "actual occlusion on frame 311 after retiming",
+      "sha256": "34fa0d1c2fde30d7c96f790a5a7c07f4a3804831bc22fe5784a8334c827ae7a8",
+      "relative_radial_error": 0.05545,
+      "limit": 0.05,
+      "fix": "agent revised wing folding around every contact; no tolerance change"
+    },
+    {
+      "state": "earlier validated delay-only cut; absolute-time loop test failed",
+      "sha256": "19417d55bf0f68bbe45c6e01788eb7dd1f1efe31d42ea1ed11ec6d38f6827739",
+      "fix": "replace non-integer wing cycles by six complete cycles; rerender and remeasure"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "opencv": "4.13.0",
+    "pillow": "13.0.0",
+    "scipy": "1.17.0",
+    "ffmpeg": "7.1.6"
+  },
+  "phase_lock_unittest": 10
+}

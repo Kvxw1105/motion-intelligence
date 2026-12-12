@@ -1,0 +1,65 @@
+{
+  "recipe_sha256": "ab79e895af640ba390ff4e885af627e00528d80e3b6697d2d07894b213ac98dd",
+  "input_delay": 7,
+  "before": {
+    "sha256": "9d4c5a0e6395e7203e86e8880b047bb1265c32c03ec4f2b8fccad1d5c64e7dde",
+    "decision": "retime",
+    "detected_lag_frames": 7,
+    "fitted_max_deg": 0.2619,
+    "observed_max_deg": 68.0611,
+    "observed_mae_deg": 7.046,
+    "contact_centres": [
+      51,
+      146,
+      224,
+      309
+    ],
+    "local_lags": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "follower_turns": 1.00008,
+    "frames": 360,
+    "lower_mean_delta_at_loop": 2.1333,
+    "adjacent_delta": 0.1228
+  },
+  "patch_frames": -7,
+  "revised_delay": 0,
+  "after": {
+    "sha256": "9da139f9a5e8dac84460e2085486ab86a57b84d586bd059bfcea5dcacfbb6b10",
+    "decision": "pass",
+    "detected_lag_frames": 0,
+    "fitted_max_deg": 0.2563,
+    "observed_max_deg": 0.2563,
+    "observed_mae_deg": 0.0759,
+    "contact_centres": [
+      51,
+      146,
+      224,
+      309
+    ],
+    "local_lags": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "follower_turns": 1.00012,
+    "frames": 360,
+    "lower_mean_delta_at_loop": 2.0925,
+    "adjacent_delta": 0.1252
+  },
+  "audio": {
+    "peak_dbfs": -3.29,
+    "rms_dbfs": -21.5,
+    "decoded_duration_s": 12.01067,
+    "brightest_attack_delta_ms": [
+      5.0,
+      3.33,
+      3.33,
+      5.0
+    ]
+  }
+}
