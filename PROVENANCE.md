@@ -68,3 +68,12 @@ Independently authored director, render_director, director_proof, demo_director 
 ## V0.7 additive extension
 
 Original open_world, render_wave and reference_gallery modules reuse installed OpenCV, NumPy, SciPy, FFmpeg and existing MIE evidence/director code. Reference source: matplotlib/matplotlib commit 8aff9c314b5d3d1ff2cd3c47b0ab49bd7b1fc217, gallery simple_anim.py and rain.py (Nicolas P. Rougier), Matplotlib license and copyright retained in local research package; source blobs and render modifications recorded in docs/motion-intelligence-open-world-v07.md. No external source files, reference videos, fonts, model weights, dependency binaries or private research material added to this GitHub commit. Existing upstream LICENSE and NOTICE unchanged.
+
+
+## Coverage Gate 0.1 draft branch
+
+- New implementation: `rea_upgrade/coverage_gate.py`, `tests/test_coverage_gate.py`, and `docs/coverage-gate-0.1*.md` are original additions for this repository branch.
+- The adapter targets the public V0.7 `motion-ir/evidence-0.2` schema and existing FFprobe runtime. It does not copy the private V0.7.3 overlay, whose `cue_witness`/`adaptive_witness` imports are not present on this branch.
+- Runtime code uses Python standard-library modules and the existing FFmpeg/ffprobe executable; tests use synthetic JSON packet fixtures and mock source metadata. No new third-party package, media, font, model weight, private user footage, Notion export, credential, OneTake code/template, or external asset is included.
+- Existing upstream `LICENSE` and `NOTICE` remain unchanged. The new files are original project additions under the repository's existing Apache-2.0 licensing posture.
+- The local 12-test run does not validate actual FFmpeg probing, complete repository regression, V0.8 integration, model understanding, audio, mobile playback or aesthetics. See `docs/coverage-gate-0.1-results.md`.

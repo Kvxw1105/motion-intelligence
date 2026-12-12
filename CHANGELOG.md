@@ -1,5 +1,14 @@
 # CHANGELOG.md
 
+## 2026-12-12 — Coverage Gate 0.1 (draft integration candidate)
+
+- Add a public-branch adapter for the existing `motion-ir/evidence-0.2` packet contract; it is not a copy of the private V0.7.3 overlay, which depends on legacy cue-witness modules absent from this branch.
+- Independently compare FFprobe source duration/dimensions/rotation with the evidence packet; validate requested extent, normalized sample grid, observation row count and timestamps, attachment IDs/timestamps, packet-local paths and attachment SHA-256 values.
+- Report head/inter-frame/tail attachment blind intervals. A caller-supplied gap threshold is required for `PASS_SAMPLING_POLICY_ONLY`; partial requests fail the full-source scope gate. No semantic-completeness or model-uplift claim.
+- Add 12 synthetic packet tests; local result: `12 passed in 0.06s`. Tests mock source metadata and do not claim actual FFmpeg media integration.
+- Include `rea_upgrade*` in setuptools package discovery so the new module is included in installed distributions.
+- No external code, private footage, credentials, model weights or restricted OneTake assets added. No upstream files or LICENSE/NOTICE changed.
+
 ## 2026-12-08 — 安装与运行基线验证
 
 - 本机 venv 完成基础依赖与 `[ocr,asr,dev]` extras 安装（opencv 按上游口径回滚为 headless 版），`rea-video --help` 冒烟通过。
