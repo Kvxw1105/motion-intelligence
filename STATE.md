@@ -69,3 +69,5 @@ Current development branch: mie/v0.7-open-world, based on 03d094f41b79e93fc583f5
 - `pyproject.toml` package discovery now includes `rea_upgrade*`.
 - No private media, personal information, credentials, model weights, external assets or restricted OneTake code/templates included. Root LICENSE/NOTICE unchanged.
 - This is an isolated public draft branch / Draft PR candidate only. Do not merge until real ffprobe/media integration, packaging smoke, and target-branch regression are run. V0.8 active-probe integration is pending access to its actual source/schema.
+
+- Draft review: [PR #1 — Coverage Gate 0.1](https://github.com/Kvxw1105/motion-intelligence/pull/1), targeting `mie/v0.7-open-world`; open, draft, not merged. Branch head at PR creation: `204b4e5ff80e3ee10d307445b9d9618f0980a6c1`.
