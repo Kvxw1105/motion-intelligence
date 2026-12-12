@@ -58,3 +58,14 @@ Current development branch: mie/v0.6-director, based on 5faf1f1c6a2a950d9a9375a9
 ## V0.7 development branch checkpoint (2026-12-08)
 
 Current development branch: mie/v0.7-open-world, based on 03d094f41b79e93fc583f5f6ecad6beb79a64c16. All 38 tests passed (30 inherited + 8 new). External reference examples from pinned Matplotlib source were verified and locally rendered: traveling wave and rain. Pixel-driven wave candidate yielded held-out centerline RMSE 0.640880 px (frozen-phase baseline 53.579185 px), foreground IoU 0.472735, symmetric distance 0.316576 px over 50 decoded frames. Motion mechanism recovered, full appearance fidelity not passed; rain rejected as unknown. Source-bound context links and three model packet profiles implemented; actual rea-video decompose, OCR/VLM and provider trials not executed. Same-project examples, not blind or broad heterogeneous benchmark. No third-party source or media published in this commit. Next: independent second-project benchmark, actual semantic intake, particle lifecycle mechanism with hard negatives and portable model trial. Main unchanged. See docs/motion-intelligence-open-world-v07.md and summary/test log.
+
+
+## 2026-12-12 — Coverage Gate 0.1 draft integration candidate
+
+- Development branch: `mie/coverage-gate-0.1`, based on public `mie/v0.7-open-world` at `76faaab71ee859909b0f4cccdaaebed1d2c2fddc`. The branch is isolated from `main` and the Gemini/Antigravity V0.8 local worktree.
+- Add an independently authored adapter for the public `motion-ir/evidence-0.2` packet. The private V0.7.3 overlay was not copied byte-for-byte because its legacy cue-witness modules are absent from this public branch.
+- Checks source metadata against FFprobe, requested extent, sample counts, normalized observation timestamps, attachment IDs/timestamps, packet-local file paths and attachment SHA-256. Reports head/inter-frame/tail gaps and requires a caller-supplied gap policy before returning `PASS_SAMPLING_POLICY_ONLY`.
+- Local tests: `python -m pytest -q tests/test_coverage_gate.py` → **12 passed in 0.06s**. Synthetic evidence fixtures; ffprobe metadata mocked. Actual media integration and full project regression remain unverified.
+- `pyproject.toml` package discovery now includes `rea_upgrade*`.
+- No private media, personal information, credentials, model weights, external assets or restricted OneTake code/templates included. Root LICENSE/NOTICE unchanged.
+- This is an isolated public draft branch / Draft PR candidate only. Do not merge until real ffprobe/media integration, packaging smoke, and target-branch regression are run. V0.8 active-probe integration is pending access to its actual source/schema.
